@@ -13,19 +13,32 @@ code: The code assigned to the shoe
 product: The name of the product
 cost: The cost of the shoe
 quantity: The quantity of the shoes available
+
+
 This class also contains the following methods:
 
 get_cost: Returns the cost of the shoe
+
 get_quantity: Returns the quantity of the shoe
+
 str: Returns a string representation of the class
+
 A list named "shoes" to store the shoe objects.
+
+
 There are also several functions outside the class, which are:
 
 read_shoes_data: This function reads data from the "inventory.txt" file, creates a shoe object with this data and appends it to the "shoes" list.
+
 capture_shoes: This function allows the user to capture data about a shoe, creates a shoe object, and appends it to the "shoes" list.
+
 view_all: This function iterates over the "shoes" list and prints the details of each shoe object.
+
 re_stock: This function finds the shoe object with the lowest quantity, asks the user if they want to add to this quantity, and updates the file for this shoe.
+
 search_shoe: This function searches for a shoe in the list using its code and returns the object.
+
 value_per_item: This function calculates the total value of each item by multiplying the cost and quantity and prints this information on the console.
+
 highest_qty: This function determines the product with the highest quantity and prints it as being for sale.
 
